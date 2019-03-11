@@ -11,7 +11,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | playground | 500588 | **children** | A playground.
 | sports_centre | 176780 | **swimming_bathing** (sport=swimming) | A sports centre is a distinct facility where sports take place within an enclosed area.
 | nature_reserve | 87977 | | A protected area of importance for wildlife, flora, fauna or features of geological or other special interest.
-| picnic_table | 84684 | | A table with benches for food and rest
+| picnic_table | 84697 | | A table with benches for food and rest
 | track | 69890 | | A track for running, cycling and other non-motorised racing such as horses, greyhounds.
 | common | 57696 | | Identify land over which the public has general rights of use for certain leisure activities.
 | stadium | 44908 | | A major sports facility with substantial tiered seating.
@@ -21,7 +21,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | recreation_ground | 29196 | | null
 | marina | 23720 | | A facility for mooring leisure yachts and motor boats.
 | fitness_station | 17158 | | An outdoor facility where people can practise typical fitness excercises
-| firepit | 12467 | | A fireplace on a camp or picnic site
+| firepit | 12470 | | A fireplace on a camp or picnic site
 | water_park | 10722 | **swimming_bathing** | An amusement park with features like water slides, recreational pools (e.g. wave pools) or lazy rivers.
 | dog_park | 10373 | | A designated area, with or without a fenced boundary, where dog-owners are permitted to exercise their pets unrestrained.
 | sauna | 10273 | **swimming_bathing** | A sauna
@@ -182,7 +182,6 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | foot_bath | 13 | | null
 | exercise_point | 13 | | 
 | hammock | 13 | | 
-| firepit;picnic_table | 13 | | 
 | no | 13 | | 
 | grassland | 13 | | 
 | wild_swimming | 12 | | 
