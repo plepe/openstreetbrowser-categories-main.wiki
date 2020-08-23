@@ -15,7 +15,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | track | 69890 | | A track for running, cycling and other non-motorised racing such as horses, greyhounds.
 | common | 57696 | | Identify land over which the public has general rights of use for certain leisure activities.
 | stadium | 44908 | | A major sports facility with substantial tiered seating.
-| golf_course | 35488 | | A golf course
+| golf_course | 35488 | games | A golf course
 | slipway | 32304 | | A slipway
 | fitness_centre | 30135 | | Fitness centre
 | recreation_ground | 29196 | | null
@@ -27,7 +27,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | sauna | 10273 | **swimming_bathing** | A sauna
 | horse_riding | 8139 | | A facility where people practise horse riding, usually in their spare time.
 | resort | 6669 | | A place used for relaxation or recreation, attracting visitors for vacations, tourism and/or going swimming in a pool and/or a nearby body of water.
-| miniature_golf | 6164 | | A place or area where you can play miniature golf.
+| miniature_golf | 6164 | games | A place or area where you can play miniature golf.
 | outdoor_seating | 5667 | | A seating area, usually for the consumption of food and drink from neighbouring cafes and restaurants, often belonging to one or more of them, but not necessarily adjacent.
 | ice_rink | 5383 | | A place where you can skate and play bandy or ice hockey.
 | fishing | 5359 | | A public place for fishing
@@ -36,23 +36,23 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | dance | 4154 | | A place to go dancing.
 | bleachers | 3866 | | Raised, tiered rows of benches found at spectator events
 | bird_hide | 3613 | | A place that is used to observe wildlife, especially birds.
-| adult_gaming_centre | 3012 | | A venue with gambling machines.
-| bowling_alley | 2290 | | A facility that is equipped to play the game of bowling.
+| adult_gaming_centre | 3012 | games | A venue with gambling machines.
+| bowling_alley | 2290 | games | A facility that is equipped to play the game of bowling.
 | bandstand | 1460 | | A bandstand is an open structure where musical bands can perform concerts
-| amusement_arcade | 1447 | | A venue with pay-to-play games.
+| amusement_arcade | 1447 | games | A venue with pay-to-play games.
 | tanning_salon | 1135 | | Tanning Salon
 | swimming_area | 1070 | | An official open-space natural place where you can swim
 | hackerspace | 853 | | A place where people with common interests (science, technology, ...) meet.
 | climbing | 783 | | 
 | club | 716 | | null
 | social_club | 546 | | null
-| escape_game | 514 | | A physical adventure game in which players solve a series of puzzles using clues, hints and strategy to complete the objectives at hand.
+| escape_game | 514 | games | A physical adventure game in which players solve a series of puzzles using clues, hints and strategy to complete the objectives at hand.
 | summer_camp | 506 | **children** | A place for supervised camps for children or teenagers conducted during the summer months
 | sport | 415 | | 
 | wildlife_hide | 385 | | A place to observe wildlife.
-| disc_golf_course | 375 | | A place to play disc golf
+| disc_golf_course | 375 | games | A place to play disc golf
 | trampoline | 290 | | 
-| golf_pin | 289 | | 
+| golf_pin | 289 | games | 
 | pool | 289 | | 
 | beach | 237 | | null
 | maze | 234 | | null
@@ -61,7 +61,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | bleacher | 225 | | 
 | schoolyard | 222 | | 
 | spa | 203 | | 
-| video_arcade | 199 | | null
+| video_arcade | 199 | games | null
 | sports_hall | 192 | | A building that is used as a sports hall
 | court | 175 | | 
 | hot_spring | 172 | | Hot spring
@@ -72,7 +72,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | park_connector | 129 | | 
 | grass | 128 | | 
 | gambling | 121 | | null
-| table_tennis_table | 120 | | null
+| table_tennis_table | 120 | games | null
 | arena | 110 | | null
 | proposed | 109 | | 
 | indoor_play | 106 | **children** | 
@@ -88,7 +88,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | picnic_site | 71 | | null
 | shooting_ground | 68 | | A place where shooting enthusiasts can practice a range of disciplines.
 | parklet | 66 | | 
-| bingo | 65 | | 
+| bingo | 65 | games | 
 | construction | 64 | | 
 | karaoke | 63 | | 
 | Traditional Crag | 59 | | 
@@ -123,15 +123,15 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | soccer_golf | 25 | | A place or area where you can play [http://www.worldfootballgolf.com/footballgolf soccer golf].
 | stage | 25 | | 
 | outdoor_bathing | 25 | | 
-| mahjong | 25 | | 
+| mahjong | 25 | games | 
 | shooting_range | 25 | | 
 | picnic_table;firepit | 25 | | 
-| adult_gaming_center | 24 | | 
+| adult_gaming_center | 24 | games | 
 | carousel | 24 | | 
 | field | 23 | | 
 | forest | 23 | | 
-| bowling | 23 | | 
-| bingo_hall | 22 | | 
+| bowling | 23 | games | 
+| bingo_hall | 22 | games | 
 | cinema | 22 | | 
 | boathouse | 22 | | 
 | water_reserve | 21 | | 
@@ -139,7 +139,7 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | fountain | 21 | | 
 | monument | 21 | | 
 | equestrian | 21 | | 
-| disc_golf | 21 | | 
+| disc_golf | 21 | games | 
 | music | 20 | | 
 | club_house | 20 | | 
 | lake_bath | 20 | | 
@@ -200,6 +200,6 @@ See: https://wiki.openstreetmap.org/wiki/Key:leisure and https://taginfo.openstr
 | recreation | 11 | | 
 | wellness | 11 | | 
 | festival_grounds | 11 | | 
-| casino | 11 | | null
+| casino | 11 | games | null
 | sw | 11 | | 
 | natural_reserve | 11 | | 
